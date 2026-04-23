@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Screenshots produced by tests
+screenshot.png
+
+# Environment variables (keep secrets safe)
+.env
+
+# VS Code settings
+.vscode/
